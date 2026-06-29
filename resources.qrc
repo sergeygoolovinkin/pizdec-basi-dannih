@@ -1,0 +1,47 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file alias="group">resources/icons/group.png</file>
+        <file>resources/icons/group_add.png</file>
+        <file>resources/icons/group_delete.png</file>
+        <file>resources/icons/group_edit.png</file>
+        <file alias="user">resources/icons/user.png</file>
+        <file>resources/icons/user_add.png</file>
+        <file>resources/icons/user_delete.png</file>
+        <file>resources/icons/user_edit.png</file>
+        <file alias="admin">resources/icons/user_red.png</file>
+        <file>resources/icons/application_edit.png</file>
+        <file>resources/icons/application_link.png</file>
+        <file alias="bullet">resources/icons/bullet_blue.png</file>
+        <file>resources/icons/cancel.png</file>
+        <file>resources/icons/exclamation.png</file>
+        <file alias="link">resources/icons/link.png</file>
+        <file alias="unlink">resources/icons/link_break.png</file>
+        <file>resources/icons/onebit_34.png</file>
+        <file>resources/icons/printer.png</file>
+        <file alias="device">resources/icons/calculator.png</file>
+        <file alias="device_add">resources/icons/calculator_add.png</file>
+        <file alias="device_link">resources/icons/calculator_link.png</file>
+        <file alias="female">resources/icons/female.png</file>
+        <file alias="male">resources/icons/male.png</file>
+        <file alias="tick">resources/icons/tick.png</file>
+        <file>resources/icons/calculator_edit.png</file>
+        <file>resources/icons/control_left.png</file>
+        <file>resources/icons/control_right.png</file>
+        <file>resources/icons/pencil.png</file>
+        <file>resources/icons/cross.png</file>
+        <file>resources/icons/plus.png</file>
+    </qresource>
+    <qresource prefix="/images">
+        <file>resources/pics/blank_user.png</file>
+    </qresource>
+    <qresource prefix="/text">
+        <file>resources/data/create_db.sql</file>
+        <file>resources/data/reports/device_history.xml</file>
+        <file>resources/data/reports/group_dose.xml</file>
+        <file>resources/data/reports/user_dose.xml</file>
+        <file>resources/data/reports/user_events.xml</file>
+        <file>resources/data/reports/device_events.xml</file>
+        <file>resources/data/emergency_log.db.sql</file>
+        <file>resources/data/daily_log.db.sql</file>
+    </qresource>
+</RCC>
